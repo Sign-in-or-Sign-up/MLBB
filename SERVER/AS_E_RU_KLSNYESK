@@ -13,7 +13,7 @@
 #IP登入检测:0
 #UDP30190PORT:1
 #RU，俄罗斯克拉斯诺亚尔斯克边缘中心
-AND,((IP-CIDR,92.223.87.38/32),(DEST-PORT,30190),(PROTOCOL,UDP)),REJECT
+AND,((IP-CIDR,92.223.87.38/32,no-resolve),(DEST-PORT,30190),(PROTOCOL,UDP)),REJECT
 
 #东亚俄罗斯边缘中心克拉斯诺亚尔斯克机房
 #92.223.87.0/24，端口校对
