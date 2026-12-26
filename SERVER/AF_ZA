@@ -14,7 +14,7 @@
 
 #UDP30190PORT:1
 #ZA，南非豪登省约翰内斯堡Zenlayer
-AND,((IP-CIDR,23.248.183.50/32),(DEST-PORT,30190)),REJECT
+AND,((IP-CIDR,23.248.183.50/32,no-resolve),(DEST-PORT,30190)),REJECT
 
 #非洲南非Zenlayer豪登省约翰内斯堡机房
 #23.248.183.0/24，端口校对
