@@ -14,7 +14,7 @@
 
 #UDP30190PORT:1
 #US，美国纽约州纽约Zenlayer
-AND,((IP-CIDR,172.96.119.246/32),(DEST-PORT,30190)),REJECT
+AND,((IP-CIDR,172.96.119.246/32,no-resolve),(DEST-PORT,30190)),REJECT
 
 #北美美国Zenlayer纽约州纽约机房
 #172.96.119.0/24，端口校对
