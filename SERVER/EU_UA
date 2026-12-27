@@ -1,0 +1,30 @@
+#!name = Europe🇷🇺乌克兰基辅M
+#!desc = MLBB欧洲乌克兰ML-1432基辅机房手动选择节点/禁入。用法说明：在游戏设置内（如点击大厅右上角，或对局内小地图旁的齿轮状⚙️图标，在“网络设置”一栏，第二行的“网络加速设置”栏目内的“网络加速”切换到关闭状态。
+#!openUrl = https://apps.apple.com/app/id1160056295
+#!author = Sign-in-or-sign-out
+#!homepage = 
+#!icon = 
+#!select = 
+#!input = 
+#!tag = 无尽对决欧洲
+#!date = 2026-12-27
+
+[Rule]
+#IP登入检测:0
+#AND,((IP-CIDR,0.0.0.0/32),(DEST-PORT,30021),(PROTOCOL,TCP)),REJECT-DROP
+
+#UDP30190PORT:0
+#UA，乌克兰基辅ML
+#AND,((IP-CIDR,0.0.0.0/32),(DEST-PORT,30190),(PROTOCOL,UDP)),REJECT-DROP
+
+#欧乌克兰M基辅机房
+#163.171.137.0/24，端口校对
+
+AND,((IP-CIDR,138.113.150.38/32,no-resolve),(OR,((DEST-PORT,5006-5007),(DEST-PORT,5506-5507)))),PROXY
+
+AND,((IP-CIDR,163.171.137.0/24,no-resolve),(OR,((DEST-PORT,5001-5008),(DEST-PORT,5501-5508))),(PROTOCOL,TCP)),PROXY
+
+[MITM]
+hostname = 
+
+[Script]
