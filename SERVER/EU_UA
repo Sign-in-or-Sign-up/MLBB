@@ -1,5 +1,5 @@
 #!name = Europe🇷🇺乌克兰基辅M
-#!desc = MLBB欧洲乌克兰ML-1432基辅机房手动选择节点/禁入。用法说明：在游戏设置内（如点击大厅右上角，或对局内小地图旁的齿轮状⚙️图标，在“网络设置”一栏，第二行的“网络加速设置”栏目内的“网络加速”切换到关闭状态。
+#!desc = MLBB欧洲乌克兰Meteverse基辅机房手动选择节点/禁入。用法说明：在游戏设置内（如点击大厅右上角，或对局内小地图旁的齿轮状⚙️图标，在“网络设置”一栏，第二行的“网络加速设置”栏目内的“网络加速”切换到关闭状态。
 #!openUrl = https://apps.apple.com/app/id1160056295
 #!author = Sign-in-or-sign-out
 #!homepage = 
@@ -14,17 +14,17 @@
 #AND,((IP-CIDR,0.0.0.0/32),(DEST-PORT,30021),(PROTOCOL,TCP)),REJECT-DROP
 
 #UDP30190PORT:
-#UA，乌克兰基辅M
+#UA，乌克兰基辅Meteverse
 AND,((IP-CIDR,163.171.137.126/32,no-resolve),(DEST-PORT,30190),(PROTOCOL,UDP)),REJECT
 
-#欧乌克兰M基辅机房
+#欧乌克兰Meteverse基辅机房
 #163.171.137.0/24，端口校对
 
 AND,((IP-CIDR,163.171.137.38/32,no-resolve),(OR,((DEST-PORT,5006-5007),(DEST-PORT,5506-5507)))),PROXY
 
 AND,((IP-CIDR,163.171.137.85/32,no-resolve),(OR,((DEST-PORT,5003),(DEST-PORT,5503)))),PROXY
 
-AND,((IP-CIDR,163.171.137.98/32,no-resolve),(OR,((DEST-PORT,5001),(DEST-PORT,5501)))),PROXY
+AND,((IP-CIDR,163.171.137.98/32,no-resolve),(OR,((DEST-PORT,5001-5003),(DEST-PORT,5501-5503)))),PROXY
 
 AND,((IP-CIDR,163.171.137.0/24,no-resolve),(OR,((DEST-PORT,5001-5008),(DEST-PORT,5501-5508))),(PROTOCOL,TCP)),PROXY
 
