@@ -1,4 +1,4 @@
-#!name = America/S🇦🇷阿根廷布宜诺斯艾利斯
+#!name = America/S🇦🇷阿根廷布宜诺斯艾利斯H
 #!desc = MLBB南美阿根廷华为云布宜诺斯艾利斯机房手动选择节点/禁入。用法说明：在游戏设置内（如点击大厅右上角，或对局内小地图旁的齿轮状⚙️图标，在“网络设置”一栏，第二行的“网络加速设置”栏目内的“网络加速”切换到关闭状态。
 #!openUrl = https://apps.apple.com/app/id1160056295
 #!author = Sign-in-or-sign-out
@@ -12,18 +12,18 @@
 [Rule]
 #IP登入检测:0
 
-#UDP30190PORT:4
+#UDP30190PORT:
 #AR，阿根廷布宜诺斯艾利斯华为云
-AND,((IP-CIDR,119.8.73.33/32),(DEST-PORT,30190)),REJECT
+AND,((IP-CIDR,119.8.73.33/32,no-resolve),(DEST-PORT,30190)),REJECT
 #AR，阿根廷布宜诺斯艾利斯华为云
-AND,((IP-CIDR,119.8.74.164/32),(DEST-PORT,30190)),REJECT
+AND,((IP-CIDR,119.8.74.164/32,no-resolve),(DEST-PORT,30190)),REJECT
 #AR，阿根廷布宜诺斯艾利斯华为云
-AND,((IP-CIDR,119.8.75.95/32),(DEST-PORT,30190)),REJECT
-AND,((IP-CIDR,119.8.75.211/32),(DEST-PORT,30190)),REJECT
+AND,((IP-CIDR,119.8.75.95/32,no-resolve),(DEST-PORT,30190)),REJECT
+AND,((IP-CIDR,119.8.75.211/32,no-resolve),(DEST-PORT,30190)),REJECT
 #AR，阿根廷布宜诺斯艾利斯华为云
-AND,((IP-CIDR,119.8.76.160/32),(DEST-PORT,30190),(PROTOCOL,UDP)),REJECT
+AND,((IP-CIDR,119.8.76.160/32,no-resolve),(DEST-PORT,30190),(PROTOCOL,UDP)),REJECT
 #AR，阿根廷布宜诺斯艾利斯华为云
-AND,((IP-CIDR,119.8.77.208/32),(DEST-PORT,30190)),REJECT
+AND,((IP-CIDR,119.8.77.208/32,no-resolve),(DEST-PORT,30190)),REJECT
 
 #南美阿根廷华为云布宜诺斯艾利斯机房
 #119.8.74.0/24，端口校对
